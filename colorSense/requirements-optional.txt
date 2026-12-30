@@ -1,0 +1,2 @@
+-r requirements.txt
+pillow-heif>=0.16   # only for iPhone HEIC/HEIF photos

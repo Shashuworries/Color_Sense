@@ -1,0 +1,8 @@
+image,response,time_taken_seconds
+corrupt.jpg,"Sorry, I could not read this image. Please take the photo again.",0.0194
+dim_red.jpg,"Low light, so I may be wrong. This looks maroon.",0.0149
+glare.jpg,"This looks green. There is glare, so try tilting the item to check.",0.0088
+object_on_table.jpg,This looks red.,0.0080
+off_centre_object.jpg,This looks white.,0.0081
+stripes.png,"Mostly blue, with some white.",0.0421
+white_under_warm_bulb.jpg,This looks beige.,0.0086
