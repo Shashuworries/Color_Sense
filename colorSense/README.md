@@ -178,3 +178,14 @@ sample_images/               generated examples
 sample_results.csv           output for those examples
 docs/img/                    logo and charts
 ```
+## Author
+
+**Shashank**  
+B.Tech in Computer Science (AI & ML), VIT Bhopal (Class of 2029)
+
+I build practical, end-to-end prototypes across backend systems, full-stack web apps, and applied AI/ML—with a focus on clean architecture, automated testing, and honest documentation of real-world trade-offs. Currently seeking software, backend, and AI engineering internships.
+
+- **Core Stack:** Python, C/C++, JavaScript/TypeScript, FastAPI, Express, Flask, SQLite, PostgreSQL, React, NumPy, Pillow, scikit-learn, TensorFlow/Keras
+- **Interests:** System design, edge/offline AI, cybersecurity, and product engineering
+- **GitHub:** [github.com/Shashuworries](https://github.com/Shashuworries)
+- **LinkedIn:** [linkedin.com/in/shashank-770663370](https://www.linkedin.com/in/shashank-770663370/)
